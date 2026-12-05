@@ -18,6 +18,7 @@
 body { margin: 0; background: var(--bg); color: var(--ink); font-size: 14px; line-height: 1.45; }
 
 .layout { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; }
+main { min-width: 0; } /* lets wide content (e.g. the pipeline board) scroll inside the page instead of stretching it */
 .sidebar { background: #121a2e; color: #cfd6e6; padding: 20px 14px; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
 .brand { padding: 4px 10px 18px; border-bottom: 1px solid #263150; margin-bottom: 12px; }
 .brand-name { color: #fff; font-weight: 700; font-size: 15px; }
